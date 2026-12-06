@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"   # lat.md/, CLAUDE.md는 사이트에 넣지 않는다
+
+
+execute:
+  freeze: auto   # 계산은 로컬에서, 결과는 _freeze/에 커밋
+
+website:
+  title: Ballog
+  navbar:
+    left:
+      - text: 한국어
+        href: ko/index.qmd
+      - text: English
+        href: en/index.qmd
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: assets/style.css
+    toc: true

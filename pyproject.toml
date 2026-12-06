@@ -1,0 +1,19 @@
+[project]
+name = "ballog"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "jupyter",
+  "matplotlib",
+  "pandas",
+  "pyarrow",
+  "duckdb",
+  "pybaseball",
+  "statsbombpy",
+  "kloppy",
+  "mplsoccer",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

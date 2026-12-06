@@ -1,0 +1,2 @@
+lang: ko
+date-format: "YYYY.MM.DD"   # Quarto 기본 한국어 날짜 형식은 목록 페이지를 깨뜨린다
