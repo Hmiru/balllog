@@ -24,7 +24,7 @@ Python 환경은 uv로 관리하고 [[pyproject.toml]]과 uv.lock을 저장소�
 
 로컬에서는 uv run quarto preview로 확인하고 uv run quarto render로 전체를 만든다.
 
-배포는 [[.github/workflows/publish.yml]]이 main 브랜치에 올라온 내용을 GitHub Pages로 올린다. 처음 한 번은 로컬에서 quarto publish gh-pages를 실행해 gh-pages 브랜치를 만들어야 한다. 계산은 로컬에서 끝내고 freeze 결과를 커밋하기 때문에 Actions에서는 데이터 패키지를 설치하지 않아도 된다. 댓글은 GitHub Discussions를 쓰는 giscus로 붙이고, 방문 통계는 쿠키를 쓰지 않는 GoatCounter를 쓸 계획이다. 댓글과 통계는 아직 붙이지 않았다. 도메인은 하나로 두고 언어는 경로로 나눈다.
+배포는 [[.github/workflows/publish.yml]]이 main 브랜치에 올라온 내용을 GitHub Pages로 올린다. 사이트 주소는 https://hmiru.github.io/balllog/ 이고 언어별 목록 페이지마다 RSS 피드가 만들어진다. 계산은 로컬에서 끝내고 freeze 결과를 커밋하기 때문에 Actions에서는 데이터 패키지를 설치하지 않아도 된다. 댓글은 GitHub Discussions를 쓰는 giscus로 붙이고, 방문 통계는 쿠키를 쓰지 않는 GoatCounter를 쓸 계획이다. 댓글과 통계는 아직 붙이지 않았다. 도메인은 하나로 두고 언어는 경로로 나눈다.
 
 ## 글쓰기 보조 도구
 

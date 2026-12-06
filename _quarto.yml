@@ -10,6 +10,7 @@ execute:
 
 website:
   title: Ballog
+  site-url: https://hmiru.github.io/balllog/
   navbar:
     left:
       - text: 한국어
