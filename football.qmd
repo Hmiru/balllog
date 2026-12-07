@@ -1,0 +1,10 @@
+---
+title: Football
+toc: false
+listing:
+  contents: [ko/posts, en/posts]
+  sort: date desc
+  include:
+    categories: Football
+  fields: [image, date, title, categories]
+---

@@ -33,9 +33,6 @@ body { font-family: Pretendard, -apple-system, sans-serif; }
 a {
   color: #15803D;
 }
-body.quarto-dark a {
-  color: #4ADE80;
-}
 
 /* 카테고리: 목록 옆 분류, 글 카드, 글 머리의 분류를 같은 알약 모양으로 맞춘다.
    Quarto 기본 규칙보다 구체적이어야 해서 body부터 적는다. */
@@ -89,16 +86,35 @@ body .quarto-listing-category .category .quarto-category-count {
   color: inherit;
   opacity: 0.6;
 }
-body.quarto-dark .quarto-listing-category .category,
-body.quarto-dark div.quarto-post .listing-categories .listing-category,
-body.quarto-dark .quarto-grid-item .listing-categories .listing-category,
-body.quarto-dark .quarto-title .quarto-categories .quarto-category {
-  background-color: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.14);
-  color: #E7EBF3;
+
+/* 상단 메뉴 오른쪽 언어 전환. 햄버거 메뉴 밖에 있어 휴대폰에서도 바로 보인다 */
+.lang-switch {
+  display: flex;
+  gap: 0.15rem;
+  margin: 0 0.25rem 0 auto;
+  order: 998;  /* 검색 아이콘(999) 바로 앞 */
+  font-size: 0.9rem;
+  font-weight: 600;
 }
-body.quarto-dark .quarto-listing-category .category.active {
-  background-color: #15803D;
-  border-color: #15803D;
-  color: #FFFFFF;
+.lang-switch a {
+  color: rgba(255, 255, 255, 0.7);
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.lang-switch a[aria-current] {
+  color: #15803D;
+  background: #FFFFFF;
+}
+/* 첫 화면 방문자 수 */
+.visit-count {
+  display: flex;
+  gap: 1.2rem;
+  color: #6B6F76;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 2rem 0;
+}
+.visit-count b {
+  color: #1F1E1C;
+  margin-left: 0.3rem;
 }

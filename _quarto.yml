@@ -8,6 +8,10 @@ project:
 execute:
   freeze: auto   # 계산은 로컬에서, 결과는 _freeze/에 커밋
 
+# 첫 화면과 분야별 목록은 한국어 날짜 형식을 쓴다. en/_metadata.yml이 영어로 바꾼다
+lang: ko
+date-format: "YYYY.MM.DD"
+
 website:
   title: Ballog
   site-url: https://hmiru.github.io/balllog/
@@ -20,15 +24,14 @@ website:
     foreground: "#FFFFFF"
     logo: assets/images/logo.svg
     left:
-      - text: 한국어
-        href: ko/index.qmd
-      - text: English
-        href: en/index.qmd
+      - text: Baseball
+        href: baseball.qmd
+      - text: Football
+        href: football.qmd
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
+    theme: cosmo
     css: assets/style.css
+    include-after-body: assets/site.html
     toc: true

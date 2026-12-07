@@ -1,0 +1,56 @@
+<!-- @lat: [[stack#사이트 도구]] -->
+<script>
+// GoatCounter 사이트 코드. 비어 있으면 방문자 집계와 방문자 수 표시를 하지 않는다.
+const GOATCOUNTER = "";
+// 한국어 본문을 1분에 읽는 글자 수. 공백을 빼고 센다.
+const CHARS_PER_MIN = 500;
+
+document.addEventListener("DOMContentLoaded", () => {
+  // 로고 링크가 사이트 첫 화면을 가리키므로 여기서 사이트 뿌리 경로를 얻는다
+  const brand = document.querySelector(".navbar-brand");
+  const root = brand ? brand.getAttribute("href").replace(/index\.html$/, "") : "/";
+
+  // 언어 전환은 햄버거 메뉴 밖, 검색 아이콘 옆에 둔다
+  const search = document.getElementById("quarto-search");
+  if (search) {
+    const lang = document.createElement("div");
+    lang.className = "lang-switch";
+    const here = location.pathname.includes("/en/") ? "en" : "ko";
+    lang.innerHTML = ["ko", "en"].map(l =>
+      `<a href="${root}${l}/index.html"${l === here ? ' aria-current="true"' : ""}>${l}</a>`).join("");
+    search.before(lang);
+  }
+
+  // 글 머리에 읽는 데 걸리는 시간을 단다
+  const meta = document.querySelector(".quarto-title-meta");
+  const body = document.getElementById("quarto-document-content");
+  if (meta && body && document.querySelector("#title-block-header .quarto-title-meta-contents .date")) {
+    const clone = body.cloneNode(true);
+    clone.querySelectorAll("header, figure, .quarto-figure, script, style, pre, #quarto-appendix, .giscus")
+      .forEach(e => e.remove());
+    const chars = clone.textContent.replace(/\s/g, "").length;
+    const min = Math.max(1, Math.round(chars / CHARS_PER_MIN));
+    const item = document.createElement("div");
+    item.innerHTML = `<div class="quarto-title-meta-heading">읽는 시간</div>
+      <div class="quarto-title-meta-contents"><p>약 ${min}분</p></div>`;
+    meta.appendChild(item);
+  }
+
+  if (!GOATCOUNTER) return;
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "//gc.zgo.at/count.js";
+  s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+  document.head.appendChild(s);
+
+  // 첫 화면에만 오늘과 전체 방문 수를 보여 준다. GoatCounter가 최대 4시간 동안 캐시한다.
+  const box = document.getElementById("visit-count");
+  if (!box) return;
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
+  const get = q => fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json${q}`)
+    .then(r => r.ok ? r.json() : { count: "0" }).then(j => j.count);
+  Promise.all([get(`?start=${today}`), get("")])
+    .then(([t, all]) => { box.innerHTML = `<span>Today <b>${t}</b></span><span>Total <b>${all}</b></span>`; })
+    .catch(() => {});
+});
+</script>

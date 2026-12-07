@@ -1,0 +1,10 @@
+---
+title: Baseball
+toc: false
+listing:
+  contents: [ko/posts, en/posts]
+  sort: date desc
+  include:
+    categories: Baseball
+  fields: [image, date, title, categories]
+---
