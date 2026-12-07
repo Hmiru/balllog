@@ -118,3 +118,12 @@ body .quarto-listing-category .category .quarto-category-count {
   color: #1F1E1C;
   margin-left: 0.3rem;
 }
+/* 글 목록의 제목을 굵게 하고 아래 분류와 간격을 둔다 */
+body div.quarto-post .body h3.listing-title,
+body div.quarto-post .body h3.listing-title a {
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+body div.quarto-post .body .listing-categories {
+  margin-bottom: 0.6rem;
+}

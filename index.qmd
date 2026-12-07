@@ -10,8 +10,7 @@ listing:
 
 ![](assets/images/hero.svg){.hero-banner fig-alt="Ballog — Baseball and football analytics with open data"}
 
-공 안에 담긴 직관을 해석합니다.
-
+공 안에 담긴 직관을 해석합니다.\
 Decoding every story of the ball with data.
 
 ::: {#visit-count .visit-count}
