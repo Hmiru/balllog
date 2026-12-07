@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!box) return;
   const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
   const get = q => fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json${q}`)
-    .then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => j.count);
+    .then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => j.count_unique ?? j.count);  // 페이지 조회 수 대신 방문자 수
   Promise.all([get(`?start=${today}`), get("")])
     .then(([t, all]) => { box.innerHTML = `<span>Today <b>${t}</b></span><span>Total <b>${all}</b></span>`; })
     .catch(() => {});
