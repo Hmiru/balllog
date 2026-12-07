@@ -16,6 +16,8 @@ website:
   open-graph: true
   twitter-card: true
   navbar:
+    background: "#15803D"
+    foreground: "#FFFFFF"
     logo: assets/images/logo.svg
     left:
       - text: 한국어
