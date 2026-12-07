@@ -221,7 +221,7 @@ window.Quarto = {
 <!-- @lat: [[stack#사이트 도구]] -->
 <script>
 // GoatCounter 사이트 코드. 비어 있으면 방문자 집계와 방문자 수 표시를 하지 않는다.
-const GOATCOUNTER = "";
+const GOATCOUNTER = "miru01";
 // 한국어 본문을 1분에 읽는 글자 수. 공백을 빼고 센다.
 const CHARS_PER_MIN = 500;
 
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!box) return;
   const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
   const get = q => fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json${q}`)
-    .then(r => r.ok ? r.json() : { count: "0" }).then(j => j.count);
+    .then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => j.count);
   Promise.all([get(`?start=${today}`), get("")])
     .then(([t, all]) => { box.innerHTML = `<span>Today <b>${t}</b></span><span>Total <b>${all}</b></span>`; })
     .catch(() => {});
