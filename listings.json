@@ -1,6 +1,22 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/ko/posts/slump-2026/index.html"
+    ]
+  },
+  {
     "listing": "/en/index.html",
+    "items": []
+  },
+  {
+    "listing": "/baseball.html",
+    "items": [
+      "/ko/posts/slump-2026/index.html"
+    ]
+  },
+  {
+    "listing": "/football.html",
     "items": []
   },
   {
