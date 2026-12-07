@@ -5,6 +5,8 @@ toc: false
 
 ![](assets/images/hero.svg){.hero-banner fig-alt="Ballog — Baseball and football analytics with open data"}
 
-야구와 축구 공개 데이터로 쓰는 분석 블로그입니다. Baseball and football analysis with open data.
+공 안에 담긴 직관을 해석합니다.
+
+Decoding every story of the ball with data.
 
 [한국어 글 목록 →](ko/index.qmd){.btn .btn-primary .me-2} [English Posts →](en/index.qmd){.btn .btn-outline-secondary}

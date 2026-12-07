@@ -1,7 +1,7 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
 body { font-family: Pretendard, -apple-system, sans-serif; }
 
-/* Brand palette alignment (#1F1E1C Graphite, #3A4FD1 Indigo, #E2664B Coral) */
+/* Brand palette alignment (#1F1E1C Graphite, #15803D Green, #E2664B Coral) */
 .navbar {
   background-color: #1F1E1C !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -23,18 +23,18 @@ body { font-family: Pretendard, -apple-system, sans-serif; }
   display: block;
 }
 .btn-primary {
-  background-color: #3A4FD1;
-  border-color: #3A4FD1;
+  background-color: #15803D;
+  border-color: #15803D;
 }
 .btn-primary:hover {
-  background-color: #28389E;
-  border-color: #28389E;
+  background-color: #166534;
+  border-color: #166534;
 }
 a {
-  color: #3A4FD1;
+  color: #15803D;
 }
 body.quarto-dark a {
-  color: #7B8DF2;
+  color: #4ADE80;
 }
 
 /* 카테고리: 목록 옆 분류, 글 카드, 글 머리의 분류를 같은 알약 모양으로 맞춘다.
@@ -76,12 +76,12 @@ body .quarto-listing-category .category:hover,
 body div.quarto-post .listing-categories .listing-category:hover,
 body .quarto-grid-item .listing-categories .listing-category:hover,
 body .quarto-title .quarto-categories .quarto-category:hover {
-  border-color: #3A4FD1;
-  color: #3A4FD1;
+  border-color: #15803D;
+  color: #15803D;
 }
 body .quarto-listing-category .category.active {
-  background-color: #3A4FD1;
-  border-color: #3A4FD1;
+  background-color: #15803D;
+  border-color: #15803D;
   color: #FFFFFF;
 }
 body .quarto-listing-category .category .quarto-category-count {
@@ -98,7 +98,7 @@ body.quarto-dark .quarto-title .quarto-categories .quarto-category {
   color: #E7EBF3;
 }
 body.quarto-dark .quarto-listing-category .category.active {
-  background-color: #3A4FD1;
-  border-color: #3A4FD1;
+  background-color: #15803D;
+  border-color: #15803D;
   color: #FFFFFF;
 }
