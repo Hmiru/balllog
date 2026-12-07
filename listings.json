@@ -1,10 +1,12 @@
 [
   {
-    "listing": "/ko/index.html",
+    "listing": "/en/index.html",
     "items": []
   },
   {
-    "listing": "/en/index.html",
-    "items": []
+    "listing": "/ko/index.html",
+    "items": [
+      "/ko/posts/slump-2026/index.html"
+    ]
   }
 ]

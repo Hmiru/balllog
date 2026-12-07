@@ -9,7 +9,14 @@
 <link>https://hmiru.github.io/balllog/en/</link>
 <atom:link href="https://hmiru.github.io/balllog/en/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
+<image>
+<url>https://hmiru.github.io/balllog/assets/images/og-image.png</url>
+<title>Ballog</title>
+<link>https://hmiru.github.io/balllog/en/</link>
+<height>76</height>
+<width>144</width>
+</image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sun, 06 Dec 2026 13:25:36 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 03:57:03 GMT</lastBuildDate>
 </channel>
 </rss>

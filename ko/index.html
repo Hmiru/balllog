@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../assets/images/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-listing/list.min.js"></script>
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
@@ -90,9 +91,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -135,7 +136,15 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="alternate" type="application/rss+xml" title="Ballog" href="index.xml" data-external="1"></head>
+<link rel="alternate" type="application/rss+xml" title="Ballog" href="index.xml" data-external="1"><meta property="og:title" content="글 목록 – Ballog">
+<meta property="og:image" content="https://hmiru.github.io/balllog/assets/images/hero.svg">
+<meta property="og:site_name" content="Ballog">
+<meta property="og:image:alt" content="Ballog — 야구와 축구 데이터 분석">
+<meta name="twitter:title" content="글 목록 – Ballog">
+<meta name="twitter:image" content="https://hmiru.github.io/balllog/assets/images/hero.svg">
+<meta name="twitter:image:alt" content="Ballog — 야구와 축구 데이터 분석">
+<meta name="twitter:card" content="summary_large_image">
+</head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
@@ -314,6 +323,10 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="웹사이트">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/images/logo.svg" alt="" class="navbar-logo light-content">
+    <img src="../assets/images/logo.svg" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ballog</span>
     </a>
@@ -346,7 +359,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">분류</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">전체 <span class="quarto-category-count">(0)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">분류</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">전체 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="S0JP">KBO <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVEJTgzJTgwJUVBJUIyJUE5">타격 <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -370,13 +383,44 @@ window.Quarto = {
 </header>
 
 
+<p><img src="../assets/images/hero.svg" class="hero-banner img-fluid" alt="Ballog — 야구와 축구 데이터 분석"></p>
 
 
 
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="S0JPJTJDJUVEJTgzJTgwJUVBJUIyJUE5" data-listing-date-sort="1796774400000" data-listing-file-modified-sort="1796615804525" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="974">
+<div class="thumbnail"><a href="../ko/posts/slump-2026/index.html" class="no-external-icon">
 
+<p class="card-img-top"><img loading='lazy' src="posts/slump-2026/woba_change.png"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../ko/posts/slump-2026/index.html" class="no-external-icon">다시 부활할 수 있을까? xwOBA로 살펴본 5명</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('S0JP'); return false;">KBO</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVEJTgzJTgwJUVBJUIyJUE5'); return false;">타격</div>
+
+</div>
+<div class="listing-description">
+<a href="../ko/posts/slump-2026/index.html" class="no-external-icon">
+2025년 200타석, 2026년 300타석 이상을 뛴 KBO 타자 60명 가운데 wOBA가 가장 많이 떨어진 다섯 명은 윤동희, 신민재, 양의지, 김성윤, 디아즈입니다. 다섯 명 모두 wOBA가 0.044에서 0.072씩 내려앉았습니다. 성적표에 찍힌 하락 폭은 비슷하지만 투구와 타구 기록을 들여다보면…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../ko/posts/slump-2026/index.html" class="no-external-icon">
+<div class="listing-date">
+2026.12.09
+</div>
+</a>
+</div>
+</div>
 </div>
 <div class="listing-no-matching d-none">일치 없음</div>
 </div></main> <!-- /main -->
