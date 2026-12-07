@@ -3,7 +3,7 @@ body { font-family: Pretendard, -apple-system, sans-serif; }
 
 /* Brand palette alignment (#1F1E1C Graphite, #15803D Green, #E2664B Coral) */
 .navbar {
-  background-color: #1F1E1C !important;
+  background-color: #15803D !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 .navbar-logo {
