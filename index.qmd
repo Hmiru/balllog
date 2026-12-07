@@ -1,7 +1,10 @@
 ---
 title: Ballog
+toc: false
 ---
+
+![](assets/images/hero.svg){.hero-banner fig-alt="Ballog — Baseball and football analytics with open data"}
 
 야구와 축구 공개 데이터로 쓰는 분석 블로그입니다. Baseball and football analysis with open data.
 
-[한국어](ko/index.qmd) · [English](en/index.qmd)
+[한국어 글 목록 →](ko/index.qmd){.btn .btn-primary .me-2} [English Posts →](en/index.qmd){.btn .btn-outline-secondary}

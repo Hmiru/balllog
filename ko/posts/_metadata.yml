@@ -1,0 +1,15 @@
+# 글 아래 댓글 창. GitHub Discussions의 Announcements 분류에 글마다 토론이 하나씩 생긴다.
+comments:
+  giscus:
+    repo: Hmiru/balllog
+    repo-id: R_kgDOWI9oTw
+    category: Announcements
+    category-id: DIC_kwDOWI9oT84DM087
+    mapping: pathname
+    reactions-enabled: true
+    input-position: top
+    loading: lazy
+    language: ko
+    theme:
+      light: light
+      dark: dark_dimmed

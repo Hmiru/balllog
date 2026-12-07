@@ -6,3 +6,5 @@ listing:
   categories: true
   feed: true
 ---
+
+![](../assets/images/hero.svg){.hero-banner fig-alt="Ballog — Baseball & Football Analytics"}

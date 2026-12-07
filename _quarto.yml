@@ -11,7 +11,12 @@ execute:
 website:
   title: Ballog
   site-url: https://hmiru.github.io/balllog/
+  favicon: assets/images/favicon.svg
+  image: assets/images/og-image.png
+  open-graph: true
+  twitter-card: true
   navbar:
+    logo: assets/images/logo.svg
     left:
       - text: 한국어
         href: ko/index.qmd
